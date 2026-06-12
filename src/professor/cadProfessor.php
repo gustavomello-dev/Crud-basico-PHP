@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/style.css">
+    <title>PHP com banco de dados</title>
+</head>
+
+<body>
+
+    <section>
+        <form action="pesquisarProfessor.php" method="post">
+            <label for="">Digite o nome completo</label>
+            <input type="text" name="pesquisa" id="">
+            <input type="submit" value="Pesquisar">
+        </form>
+    </section>
+
+    <main>
+        <form action="inserirProfessor.php" method="post">
+            <label for="">Professor:</label>
+            <input type="text" name="professor" id="">
+            <label for="">Materia:</label>
+            <input type="text" name="materia" id="">
+            <label for="">Curso:</label>
+            <input type="text" name="curso">
+            <input type="submit" value="Gravar">
+        </form>
+        <button type="button" onclick="window.location.href = '../../index.php'">Voltar a Página Inicial</button>
+    </main>
+
+</body>
+
+</html>
